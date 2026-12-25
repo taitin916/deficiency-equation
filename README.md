@@ -17,6 +17,10 @@ reject; record what failed beside what succeeded.
 - Published open access (CC0) with a DOI: https://doi.org/10.5281/zenodo.25619713
 - alphaXiv: https://www.alphaxiv.org/abs/2612.deficiency-equation-mathematical-proof
 
+## The procedure
+
+[How to apply the instrument to a new family](PROCEDURE.md) — four functions, five rules, and the column: every table that shows delta shows censored_fraction beside it.
+
 ## The experiments
 
 Each experiment declares its goal, inclination, archive, permitted
