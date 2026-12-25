@@ -28,16 +28,6 @@ deficiency, and losing condition before it runs. Failures are recorded at
 the same size as successes.
 
 - [Deficiency ratios: TSP and the sweep](experiments/deficiency-ratios-tsp-sweep/) — how close is close enough: 661 of 896 TSP/delivery cases at 0.01%, all at the exact optimum, and 7,308 cases swept across eight problems from 0% to 90%.
-- [Black holes](experiments/black-hole-deficiency-20261225/) — four sessions: the confirmation door, the hole as archive, the infalling observer, and the archive that moves while the door stays fixed.
-- [Speed of light](experiments/speed-of-light-deficiency-20261225/) — the confirmation door on 36 claims, the deadline rule on 24 real cases with estimated and then sourced deadlines, and the paper *The Mediator and the Horizon*.
-- [Collatz](experiments/collatz-deficiency-20261222/) — the archive wins inside the first presentation.
-- [E = mc²](experiments/emc2/) — extraction, measurement, and moving the factors.
-- [Hodge](experiments/hodge-deficiency-20261223/) — 29 known, 15 open; confirmation is the most influential factor.
-- [P vs NP inside the equation](experiments/p-vs-np-deficiency-20261222/) — a novel route at δ = 0 at the largest size, with floors that failed.
-- [P = NP − 1](experiments/p-eq-np-minus-one-20261223/) — the missing one bit; removing confirmation inflates reported success.
-- [SAT/UNSAT ranges](experiments/sat-unsat-deficiency-range-20261223/) — the deficiency line alone ranks false above true; verification carries the judgement.
-- [Serving a 70B model](experiments/serve-70b-deficiency-20261222/) — the equation on an engineering decision.
-- [Reviewing a paper](experiments/google-paper-review-deficiency-20261223/) — the instrument separated a sound paper from a retracted one under two independent labellings, while its numerical predictions lost.
 
 ## How to try it
 
