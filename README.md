@@ -27,6 +27,7 @@ Each experiment declares its goal, inclination, archive, permitted
 deficiency, and losing condition before it runs. Failures are recorded at
 the same size as successes.
 
+- [Deficiency ratios: TSP and the sweep](experiments/deficiency-ratios-tsp-sweep/) — how close is close enough: 661 of 896 TSP/delivery cases at 0.01%, all at the exact optimum, and 7,308 cases swept across eight problems from 0% to 90%.
 - [Black holes](experiments/black-hole-deficiency-20261225/) — four sessions: the confirmation door, the hole as archive, the infalling observer, and the archive that moves while the door stays fixed.
 - [Speed of light](experiments/speed-of-light-deficiency-20261225/) — the confirmation door on 36 claims, the deadline rule on 24 real cases with estimated and then sourced deadlines, and the paper *The Mediator and the Horizon*.
 - [Collatz](experiments/collatz-deficiency-20261222/) — the archive wins inside the first presentation.
