@@ -1,5 +1,15 @@
 # The Deficiency Equation
 
+In 896 TSP and delivery cases checked against the exact optimum, 661
+reached a deficiency of exactly 0% and 235 failed — and not one case
+landed in between: no deficiency fell in (0, 0.01%], and the smallest
+failure was 0.0165%. Across a sweep of 7,308 cases in eight problems,
+moving the permitted deficiency from 0% to 0.1% changed the success
+rate by at most 2.3 points in seven of the eight; moving it to 90%
+changed it by 16.9 to 52.0 points. Every number is in
+[experiments/deficiency-ratios-tsp-sweep/](experiments/deficiency-ratios-tsp-sweep/),
+reproducible from its CSV files.
+
 **Equation = Goal + Inclination + Archive + Deficiency + Confirmation**
 
 معادلة القصور: المعادلة = الهدف + الميل + الأرشيف + القصور + التأكيد
