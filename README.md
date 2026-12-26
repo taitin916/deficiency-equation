@@ -39,6 +39,10 @@ the same size as successes.
 
 - [Deficiency ratios: TSP and the sweep](experiments/deficiency-ratios-tsp-sweep/) — how close is close enough: 661 of 896 TSP/delivery cases at 0.01%, all at the exact optimum, and 7,308 cases swept across eight problems from 0% to 90%.
 
+## Calibration
+
+[The Clock That Was Right Twice a Day](the-clock-that-was-right/) — an essay on calibration, human judgment, and the deficiency equation: a stopped clock is exactly right twice a day and a clock one minute slow never is, yet the slow one is the one you wrap. What a count of successes rewards, where accuracy resides once a slip of paper says "add one minute", what a second clock set from the same source cannot confirm, and an experiment for the reader against an ordinary second look.
+
 ## How to try it
 
 1. Write the goal so that success and failure are both recognisable.
