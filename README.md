@@ -43,6 +43,10 @@ the same size as successes.
 
 [The Clock That Was Right Twice a Day](the-clock-that-was-right/) — an essay on calibration, human judgment, and the deficiency equation: a stopped clock is exactly right twice a day and a clock one minute slow never is, yet the slow one is the one you wrap. What a count of successes rewards, where accuracy resides once a slip of paper says "add one minute", what a second clock set from the same source cannot confirm, and an experiment for the reader against an ordinary second look.
 
+## Truth from imagination
+
+[The Deficiency Equation — Truth from Imagination](truth-from-imagination/) — an essay with a calculation anyone can repeat: five crates, ten loading plans, one that passes. The captain burns the nine failures; the clerk keeps both readings beside each, and the next morning the rejected plans carry the relation the winning plan cannot. A perfectly measured distance can conceal which way to move — keep the signed difference, and the side the crate sits on.
+
 ## How to try it
 
 1. Write the goal so that success and failure are both recognisable.
