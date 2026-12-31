@@ -40,3 +40,4 @@ which part of a failed attempt was worth keeping.
 - [الورقة (Markdown)](Truth-from-Imagination.md)
 - [الدفتر — الفحوص الأربعون كلها (CSV)](Cargo-Checks.csv)
 - [سكريبت الفحص (Python، مكتبة قياسية فقط)](cargo_check.py)
+- [الصفحة الأمامية للمستودع](../README.md)

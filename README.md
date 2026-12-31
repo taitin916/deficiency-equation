@@ -26,6 +26,7 @@ reject; record what failed beside what succeeded.
 - [The Deficiency Equation and Its Mathematical Proof](DEFICIENCY-EQUATION-PROOF-EN.md) ([PDF](DEFICIENCY-EQUATION-PROOF-EN.pdf))
 - Published open access (CC0) with a DOI: https://doi.org/10.5281/zenodo.25619713
 - alphaXiv: https://www.alphaxiv.org/abs/2612.deficiency-equation-mathematical-proof
+- [The Question Carries Its Scope](PAPER-EN.md) — the complementary paper: thirteen families read through the scope of the question.
 
 ## The procedure
 
@@ -67,3 +68,7 @@ the same size as successes.
 بجانب ما نجح.
 
 قصوري أنني لا أستطيع أن أجرب هذا عنك، فجرّبه بنفسك.
+
+الورقة المكمّلة: [The Question Carries Its Scope](PAPER-EN.md) — ثلاث عشرة عائلة تُقرأ من نطاق السؤال (بالإنجليزية).
+
+Related repository: [P-vs-NP](https://github.com/taitin916/P-vs-NP) — the door: the thesis, the papers, and the closing essay.
