@@ -1,0 +1,11 @@
+# Reservations — Developing the Deficiency Equation and Continuous Repair Until It Works
+
+This file comes last, and it is symmetric: it does not say the paper is wholly wrong, and it does not claim here that the paper is wholly right. Try the loop first, on one living matter with the two records kept, and return with what reality said.
+
+- The multiplicative model η = η_seed · η_soil · η_water · η_care is an instrument for showing why one symptom can hide many causes; it is not claimed as the form of every real dependence. Where factors interact in other forms, the discriminating swap still applies, but the arithmetic of the model must be repaired like any other factor.
+- The termination statement is conditional in exactly the way the paper states: a finite declared space of repairs, an archive that is actually kept, and no unchanged repetition. Where the space is open, the paper claims discipline, not a guarantee — each round must move δ, sharpen the diagnosis, or eliminate a family of causes, or it is repetition wearing repair's clothes.
+- Diagnosis can itself be the faulty factor. A discriminating test run in a misdeclared context π, or judged by a lenient or captured κ, returns verdicts that measure the test rather than the seed. The loop repairs this only if the archive records the conditions of the test beside its verdict.
+- "A few days" is a scope decision, not a constant of nature. How long bounded tending must run before it may judge a seed depends on the matter, and declaring that length before the round is part of the equation; a verdict taken too early condemns slow sound seeds, and one taken too late spends the season.
+- Where a part of this paper is in error, the error is kept and named rather than hidden: the flawed line, if there is one, is most likely the claim that moving one factor at a time is always the cheapest honest test. In some gardens a combined move may identify the cause sooner; try both, measure the cost of identification, and let the archive decide.
+
+These reservations are not a verdict. They are not 100% right, and the paper is not thereby 100% wrong. Try it first: declare one equation, tend it through its scope, keep the two records, repair one factor at a time — and report what grew, including the line that fails, named exactly, if one does.

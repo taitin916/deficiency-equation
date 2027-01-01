@@ -52,6 +52,10 @@ the same size as successes.
 
 [The Ship That Sails into the Unknown and Returns to Earth After Every Voyage](the-ship-that-returns-to-earth/) — a philosophical paper: two harbours, the same ships and charts, and one custom changed on shore. What we expect on our return can influence what we dare to investigate; the return of a claim, the passage of a benefit into another life, and the return of the person who went looking each have their own witness, and one of them deserves a welcome even when the other two have yet to occur.
 
+## Continuous repair until it works
+
+[Developing the Deficiency Equation and Continuous Repair Until It Works](continuous-repair-until-it-works/) — a philosophical and mathematical paper: a sound seed in suitable soil still dies if the care stops, an unsound seed tended for a few days teaches changing the seed, and sometimes the fault is in one other factor only — the soil, or salts in the water. Declare, tend, return, keep the two records, diagnose the symptom to its cause, repair one factor, and repeat until it works.
+
 ## How to try it
 
 1. Write the goal so that success and failure are both recognisable.
@@ -76,6 +80,8 @@ the same size as successes.
 الورقة المكمّلة: [The Question Carries Its Scope](PAPER-EN.md) — ثلاث عشرة عائلة تُقرأ من نطاق السؤال (بالإنجليزية).
 
 السفينة التي تعود إلى الأرض: [The Ship That Sails into the Unknown and Returns to Earth After Every Voyage](the-ship-that-returns-to-earth/) — ورقة فلسفية (بالإنجليزية، مع مقدمة بالعربية): ميناءان والسفن والخرائط نفسها وعادة واحدة تتغير على الشاطئ، وثلاث عودات لكل واحدة شاهدها.
+
+الإصلاح المستمر حتى تعمل: [Developing the Deficiency Equation and Continuous Repair Until It Works](continuous-repair-until-it-works/) — ورقة فلسفية ورياضية (بالإنجليزية، مع مقدمة بالعربية): بذرة سليمة تموت إن توقفت الرعاية، وبذرة غير سليمة تعلّم تغييرها، وأحيانًا العيب في عامل واحد آخر — التربة أو أملاح الماء.
 
 Related repository: [P-vs-NP](https://github.com/taitin916/P-vs-NP) — the door: the thesis, the papers, and the closing essay.
 
