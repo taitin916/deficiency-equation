@@ -1,7 +1,7 @@
 08c738767a2c645d42e25392bb3b7b6ecf57ee9108a2b6a67062ea6bbdeb5ef5  DEFICIENCY-EQUATION-PROOF-EN.md
 67b222b8287764ee38740aaf25392c41244037ee883b74a872d500bf4fa1ff30  DEFICIENCY-EQUATION-PROOF-EN.pdf
 439370cbf90f91c41d771fc881770f155826f2a82a9958263b97811da920bb2f  PROCEDURE.md
-b1910174c67db4b6281cc91e1e8457f278d6ae3b91d6639fd6d8664cfeb550ec  README.md
+cb5f24cfd43303b37aa44a0d55e3e828f3b455acaa605d62e0076d9e7a726488  README.md
 26d8661b2c27d21de16020e3ef26e8f553734b270b43ffd3c51f8c555eacd234  experiments/deficiency-ratios-tsp-sweep/README.md
 e8bb6af492fe37665e2014592e39f748d9b62fb4aa2cf47d371e0af6e8efcd48  experiments/deficiency-ratios-tsp-sweep/sweep/MANIFEST.sha256
 134b7dbee9a53f1cd640e9accef637eae7a354fbf5538d2cb6047b42b8229378  experiments/deficiency-ratios-tsp-sweep/sweep/REPORT-AR.md
@@ -39,3 +39,12 @@ f86252ff379eccdaf70565584d9b20341a56081e72e0019653b64bc4f75ec681  truth-from-ima
 60586207a289a4e5ba3a461087592daf58cecaa73eda4528589a5e8dd38b93b6  truth-from-imagination/Truth-from-Imagination.md
 6f93a5efe5ef4608d993df3bf57eba1add159962540743391c0054bc5bd1b641  truth-from-imagination/cargo_check.py
 e8d2e8d18f0a7018f9ca2a21da5b6f6e739ddf93d694fd36cff4964261120461  PAPER-EN.md
+ae1083ccfd8e2db28e6a2be45f8715c1dc94b0599f752d0356ecc6f6c354fe2e  the-ship-that-returns-to-earth/README.md
+301339c1fbc077f36b4844f2a62879f2f8f6fa5fbcfe69c86d8f462362e5a2de  the-ship-that-returns-to-earth/PAPER-EN.md
+36eb2cb99487fd5b57168f5dccef16fafb1632467e04c9308668e041fbd63e39  the-ship-that-returns-to-earth/PAPER-EN.html
+27d0d48ec77894adc859e319fc76c1daf9984c455fe0064aa8629348851ffbf3  the-ship-that-returns-to-earth/PAPER-EN.pdf
+f8c9ed14db239b3e9ea5fd87ec4e4410cdee09a2431623a955574a7223412a1a  the-ship-that-returns-to-earth/TRY-AND-AVOID-EN.md
+84e7afebc8e278ebbab31aef86dae938d17de2e1628acb7ca2de0b2fa8739582  the-ship-that-returns-to-earth/TRY-AND-AVOID-AR.md
+c39791754e973a446dafe2aa982add37803e2f29d04d3aaaf1be77063db4610a  the-ship-that-returns-to-earth/RESERVATIONS-EN.md
+968569aa27fb4b8fcf0b225b7280eb859167f3d9c4592c855c268b0f637531d2  the-ship-that-returns-to-earth/RESERVATIONS-AR.md
+6c043d5c2eafbef0cfdca0c84ac79f387c17bb3aedceecd33c87a4ec35e25c22  the-ship-that-returns-to-earth/MANIFEST.txt

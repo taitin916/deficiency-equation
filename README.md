@@ -48,6 +48,10 @@ the same size as successes.
 
 [The Deficiency Equation — Truth from Imagination](truth-from-imagination/) — an essay with a calculation anyone can repeat: five crates, ten loading plans, one that passes. The captain burns the nine failures; the clerk keeps both readings beside each, and the next morning the rejected plans carry the relation the winning plan cannot. A perfectly measured distance can conceal which way to move — keep the signed difference, and the side the crate sits on.
 
+## The ship that returns to Earth
+
+[The Ship That Sails into the Unknown and Returns to Earth After Every Voyage](the-ship-that-returns-to-earth/) — a philosophical paper: two harbours, the same ships and charts, and one custom changed on shore. What we expect on our return can influence what we dare to investigate; the return of a claim, the passage of a benefit into another life, and the return of the person who went looking each have their own witness, and one of them deserves a welcome even when the other two have yet to occur.
+
 ## How to try it
 
 1. Write the goal so that success and failure are both recognisable.
@@ -70,6 +74,8 @@ the same size as successes.
 قصوري أنني لا أستطيع أن أجرب هذا عنك، فجرّبه بنفسك.
 
 الورقة المكمّلة: [The Question Carries Its Scope](PAPER-EN.md) — ثلاث عشرة عائلة تُقرأ من نطاق السؤال (بالإنجليزية).
+
+السفينة التي تعود إلى الأرض: [The Ship That Sails into the Unknown and Returns to Earth After Every Voyage](the-ship-that-returns-to-earth/) — ورقة فلسفية (بالإنجليزية، مع مقدمة بالعربية): ميناءان والسفن والخرائط نفسها وعادة واحدة تتغير على الشاطئ، وثلاث عودات لكل واحدة شاهدها.
 
 Related repository: [P-vs-NP](https://github.com/taitin916/P-vs-NP) — the door: the thesis, the papers, and the closing essay.
 
