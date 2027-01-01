@@ -56,6 +56,10 @@ the same size as successes.
 
 [Developing the Deficiency Equation and Continuous Repair Until It Works](continuous-repair-until-it-works/) — a philosophical and mathematical paper: a sound seed in suitable soil still dies if the care stops, an unsound seed tended for a few days teaches changing the seed, and sometimes the fault is in one other factor only — the soil, or salts in the water. Declare, tend, return, keep the two records, diagnose the symptom to its cause, repair one factor, and repeat until it works.
 
+## The proof and continuous repair, in one paper
+
+[The Deficiency Equation, Its Mathematical Proof, and Continuous Repair Until It Works](deficiency-equation-proof-and-continuous-repair/) — a mathematical paper joining the two movements in one proof: inside a single attempt, verification and bounded deficiency first and least effort last; across attempts, declare, tend, return, keep the two records, diagnose the symptom to its cause, repair one factor, and repeat until it works.
+
 ## How to try it
 
 1. Write the goal so that success and failure are both recognisable.
@@ -82,6 +86,8 @@ the same size as successes.
 السفينة التي تعود إلى الأرض: [The Ship That Sails into the Unknown and Returns to Earth After Every Voyage](the-ship-that-returns-to-earth/) — ورقة فلسفية (بالإنجليزية، مع مقدمة بالعربية): ميناءان والسفن والخرائط نفسها وعادة واحدة تتغير على الشاطئ، وثلاث عودات لكل واحدة شاهدها.
 
 الإصلاح المستمر حتى تعمل: [Developing the Deficiency Equation and Continuous Repair Until It Works](continuous-repair-until-it-works/) — ورقة فلسفية ورياضية (بالإنجليزية، مع مقدمة بالعربية): بذرة سليمة تموت إن توقفت الرعاية، وبذرة غير سليمة تعلّم تغييرها، وأحيانًا العيب في عامل واحد آخر — التربة أو أملاح الماء.
+
+الإثبات والإصلاح المستمر في ورقة واحدة: [The Deficiency Equation, Its Mathematical Proof, and Continuous Repair Until It Works](deficiency-equation-proof-and-continuous-repair/) — ورقة رياضية (بالإنجليزية، مع مقدمة بالعربية): المختار داخل الجولة والإصلاح عبر الجولات، والتحقق أولًا والقصور محدود والجهد أخيرًا والإصلاح دائمًا.
 
 Related repository: [P-vs-NP](https://github.com/taitin916/P-vs-NP) — the door: the thesis, the papers, and the closing essay.
 
